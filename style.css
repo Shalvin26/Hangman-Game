@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 0 10px;
+   background-color:#FCF9EA;
+}
+
+/* Fixed top heading */
+.top-heading {
+  position: fixed;
+  top: 10px;
+  left: 0;
+  width: 100%;
+  height: 6rem; /* fixed height for spacing */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:#FCF9EA ;
+  color: #BADFDB;
+  
+  z-index: 1000;
+}
+
+/* Heading text styling */
+.top-heading h1 {
+  margin: 0;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: clamp(4rem, 5vw, 5rem);
+  font-weight: 900;
+  text-align: center;
+}
+
+.container{
+    border-radius: 30px;
+    width:850px;
+    background:#BADFDB;
+    display:flex;
+    gap:70px;
+    align-items: flex-end;
+    padding :60px 40px;
+
+}
+
+.hangmandiv img{
+    max-width: 270px;
+
+}
+.hangmandiv h1{
+    font-size: 1.45rem ;
+    margin-top: 20px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.word-display{
+    display:flex;
+    list-style: none;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.word-display .letter{
+    width: 28px;
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+
+    margin-bottom:40px;
+    border-bottom: 3px solid black;
+}
+.word-display .letter.guessed{
+
+    border-color: transparent;
+    margin: -40px 0 35px;
+}
+.gamebox h4{
+    text-align:center;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom:15px
+
+} 
+.gamebox h4 b{
+    font-weight: 600;
+}
+.gamebox .guessesleft b{
+    color: rgb(229, 48, 48);
+}
+.gamebox .keyboard{
+    display: flex;
+    gap:5px;
+    flex-wrap:wrap;
+    justify-content:center;
+
+}
+:where(.game-modal, .keyboard) button{
+    color: aliceblue;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    outline:none;
+    border:none;
+    background: rgb(143, 121, 185);
+    border-radius: 4px;
+    text-transform:uppercase;
+}
+
+
+.keyboard button{
+    padding:7px;
+    width: calc(100% / 10 -5px);
+}
+.keyboard button:disabled{
+    background-color: rgb(143, 135, 160);
+    cursor: not-allowed;
+}
+
+:where(.game-modal, .keyboard) button:hover{
+  background-color:rgb(172, 154, 205) ;
+}
+
+.game-modal{
+     position: fixed;
+     left: 0;
+     top:0;
+     width: 100%;
+     height: 100%;
+     opacity: 0;
+     pointer-events: none;
+     z-index: 999;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     background: rgba(0,0,0,0.6);
+     transition: opacity 0.4s ease;
+
+}
+.game-modal.show{
+    opacity: 1;
+    pointer-events:auto;
+    
+}
+.game-modal .content{
+    background-color: aliceblue;
+    background: rgba(229, 207, 207, 0.9);
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    border-radius:10px;
+    padding:30px;
+    
+}
+
+.game-modal img{
+    width: 120px;
+}
+
+.game-modal h4{
+    font-size: 1.53rem;
+}
+
+.game-modal p{
+ font-size: 1.15rem;
+ margin:15px 0 30px;
+ font-weight: 500;
+}
+.game-modal p b {
+    font-weight: 900;
+}
+
+.game-modal button{
+    color: #39393d;
+    padding: 12px 12px ;
+    border: 3px solid rgb(157, 138, 138);
+    border-radius: 10px;
+}
+@media(max-width:782px){
+    .container{
+        flex-direction: column;
+        padding:30px 15px;
+        align-items: center;
+
+    }
+    .hangmandiv img{
+        max-width: 200px;
+    }
+    .hangmandiv h1{
+        display: none;
+    }
+}

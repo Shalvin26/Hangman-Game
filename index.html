@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hangman Game</title>
+    <link rel="stylesheet" href="style.css">
+      <script src="jsfiles/wordlist.js" defer></script>
+    <script src="jsfiles/script.js" defer></script>
+   
+</head>
+<body>
+   <div class="top-heading">
+        <h1>Hangman Game</h1>
+    </div>
+
+    <div class="game-modal">
+        <div class="content">
+            <img src="images/lost.gif" alt="lostgif">
+            <h4>Game Over!!</h4>
+            <p>The Correct word was: <b> rainbow</b></p>
+            <button class="playagain">Play Again</button>
+        </div>
+    </div>
+
+  
+    <div class="container">
+       
+        <div class="hangmandiv">
+            <img  src="images/hangman-0.svg" alt="startingpoint" id="hangmanimage">
+            
+        </div>
+
+        <div class="gamebox">
+            <ul class="word-display">
+                
+            </ul>
+            <h4>
+                <b>
+                    Hint: Lorem ipsum, date quisquam deleniti oribstiiae facilis Nisi, eligendi consectetur.
+                </b>
+            </h4>
+            <h4 class="guessesleft">
+                Incorrect Guesses: <b>0 / 6</b>
+            </h4>
+            <div class="keyboard">
+               
+            </div>
+        </div>
+    </div>
+</body>
+</html>
